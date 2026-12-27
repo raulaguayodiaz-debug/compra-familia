@@ -1,0 +1,15 @@
+{
+  // Para desplegar desde GitHub. Se sube junto a worker-todo-en-uno.js, en la raiz del repositorio.
+  "name": "compra-familia",
+  "main": "worker-todo-en-uno.js",
+  "compatibility_date": "2026-10-15",
+
+  // Conserva las variables y secretos que pongas en el panel de Cloudflare (por ejemplo FAMILY_CODE)
+  "keep_vars": true,
+
+  // Base de datos D1: cambia SOLO el texto entre comillas de database_id por el ID de tu base de datos
+  // (en Cloudflare: Almacenamiento y bases de datos -> D1 -> lista-compra -> "Database ID")
+  "d1_databases": [
+    { "binding": "DB", "database_name": "lista-compra", "database_id": "PEGA-AQUI-EL-ID-DE-LA-BASE-DE-DATOS" }
+  ]
+}
